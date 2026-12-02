@@ -1,0 +1,3650 @@
+{
+ "source": "covers",
+ "books": [
+  {
+   "id": "the-fry-chronicles-10",
+   "title": "The Fry Chronicles",
+   "author": "Stephen Fry",
+   "year": 2010,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Stephen Fry.",
+   "cover_file": "the-fry-chronicles-10.jpg",
+   "rating": 3.87,
+   "ratings_count": 14037,
+   "also_liked": [
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.402
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.36
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.313
+    },
+    {
+     "id": "is-it-just-me-43",
+     "score": 0.297
+    },
+    {
+     "id": "our-band-could-be-your-life-71",
+     "score": 0.295
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.276
+    }
+   ]
+  },
+  {
+   "id": "troublemaker-4",
+   "title": "Troublemaker",
+   "author": "Leah Remini",
+   "year": 2015,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Leah Remini.",
+   "cover_file": "troublemaker-4.jpg",
+   "rating": 3.98,
+   "ratings_count": 25172,
+   "also_liked": [
+    {
+     "id": "hamilton-11",
+     "score": 0.376
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.376
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.355
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.321
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.321
+    },
+    {
+     "id": "humans-of-new-york-16",
+     "score": 0.239
+    }
+   ]
+  },
+  {
+   "id": "who-s-afraid-of-virginia-woolf-81",
+   "title": "Who's Afraid of Virginia Woolf?",
+   "author": "Edward Albee",
+   "year": 1962,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Edward Albee.",
+   "cover_file": "who-s-afraid-of-virginia-woolf-81.jpg",
+   "rating": 4.09,
+   "ratings_count": 45045,
+   "also_liked": [
+    {
+     "id": "who-s-afraid-of-virginia-woolf-64",
+     "score": 1.0
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.375
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.366
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.36
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.323
+    },
+    {
+     "id": "m-train-47",
+     "score": 0.315
+    }
+   ]
+  },
+  {
+   "id": "talking-as-fast-as-i-can-65",
+   "title": "Talking As Fast As I Can",
+   "author": "Lauren Graham",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Lauren Graham.",
+   "cover_file": "talking-as-fast-as-i-can-65.jpg",
+   "rating": 4.04,
+   "ratings_count": 30471,
+   "also_liked": [
+    {
+     "id": "darth-vader-and-son-26",
+     "score": 0.658
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.394
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.335
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.319
+    },
+    {
+     "id": "born-to-run-29",
+     "score": 0.277
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.266
+    }
+   ]
+  },
+  {
+   "id": "me-talk-pretty-one-day-30",
+   "title": "Me Talk Pretty One Day",
+   "author": "David Sedaris",
+   "year": 2000,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par David Sedaris.",
+   "cover_file": "me-talk-pretty-one-day-30.jpg",
+   "rating": 3.97,
+   "ratings_count": 495736,
+   "also_liked": [
+    {
+     "id": "bossypants-3",
+     "score": 0.315
+    },
+    {
+     "id": "yes-please-44",
+     "score": 0.261
+    },
+    {
+     "id": "rosencrantz-and-guildenstern-are-dead-79",
+     "score": 0.24
+    },
+    {
+     "id": "life-49",
+     "score": 0.195
+    },
+    {
+     "id": "the-story-of-art-77",
+     "score": 0.169
+    },
+    {
+     "id": "the-story-of-art-46",
+     "score": 0.169
+    }
+   ]
+  },
+  {
+   "id": "the-gashlycrumb-tinies-33",
+   "title": "The Gashlycrumb Tinies",
+   "author": "Edward Gorey",
+   "year": 1963,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Edward Gorey.",
+   "cover_file": "the-gashlycrumb-tinies-33.jpg",
+   "rating": 4.23,
+   "ratings_count": 37054,
+   "also_liked": [
+    {
+     "id": "an-illustrated-life-37",
+     "score": 0.436
+    },
+    {
+     "id": "just-kids-12",
+     "score": 0.305
+    },
+    {
+     "id": "art-fear-68",
+     "score": 0.3
+    },
+    {
+     "id": "arcadia-48",
+     "score": 0.29
+    },
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.28
+    },
+    {
+     "id": "the-diary-of-frida-kahlo-41",
+     "score": 0.277
+    }
+   ]
+  },
+  {
+   "id": "hamilton-11",
+   "title": "Hamilton",
+   "author": "Lin-Manuel Miranda",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Lin-Manuel Miranda.",
+   "cover_file": "hamilton-11.jpg",
+   "rating": 4.47,
+   "ratings_count": 24800,
+   "also_liked": [
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 1.0
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.483
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.477
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.442
+    },
+    {
+     "id": "born-to-run-29",
+     "score": 0.393
+    },
+    {
+     "id": "troublemaker-4",
+     "score": 0.376
+    }
+   ]
+  },
+  {
+   "id": "m-train-47",
+   "title": "M Train",
+   "author": "Patti Smith",
+   "year": 2015,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Patti Smith.",
+   "cover_file": "m-train-47.jpg",
+   "rating": 3.94,
+   "ratings_count": 15634,
+   "also_liked": [
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.464
+    },
+    {
+     "id": "who-s-afraid-of-virginia-woolf-81",
+     "score": 0.315
+    },
+    {
+     "id": "who-s-afraid-of-virginia-woolf-64",
+     "score": 0.315
+    },
+    {
+     "id": "just-kids-12",
+     "score": 0.281
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.276
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.276
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender-the-search-par-42",
+   "title": "Avatar: The Last Airbender# The Search Part 1",
+   "author": "Gene Luen Yang",
+   "year": 2013,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Gene Luen Yang.",
+   "cover_file": "avatar-the-last-airbender-the-search-par-42.jpg",
+   "rating": 4.29,
+   "ratings_count": 19675,
+   "also_liked": [
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-58",
+     "score": 0.508
+    },
+    {
+     "id": "avatar-the-last-airbender-the-lost-adven-60",
+     "score": 0.476
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.448
+    },
+    {
+     "id": "how-music-works-54",
+     "score": 0.444
+    },
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-63",
+     "score": 0.346
+    },
+    {
+     "id": "harry-potter-a-pop-up-book-82",
+     "score": 0.329
+    }
+   ]
+  },
+  {
+   "id": "wall-and-piece-0",
+   "title": "Wall and Piece",
+   "author": "\"Banksy\"",
+   "year": 1988,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par \"Banksy\".",
+   "cover_file": "wall-and-piece-0.jpg",
+   "rating": 3.83,
+   "ratings_count": 149453,
+   "also_liked": [
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.68
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.676
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.626
+    },
+    {
+     "id": "the-story-of-art-77",
+     "score": 0.581
+    },
+    {
+     "id": "the-story-of-art-46",
+     "score": 0.581
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.527
+    }
+   ]
+  },
+  {
+   "id": "as-you-wish-78",
+   "title": "As You Wish",
+   "author": "Cary Elwes",
+   "year": 2014,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Cary Elwes.",
+   "cover_file": "as-you-wish-78.jpg",
+   "rating": 4.08,
+   "ratings_count": 31886,
+   "also_liked": [
+    {
+     "id": "avatar-the-last-airbender-the-rift-part--31",
+     "score": 0.786
+    },
+    {
+     "id": "this-is-your-brain-on-music-5",
+     "score": 0.398
+    },
+    {
+     "id": "life-49",
+     "score": 0.336
+    },
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.15
+    },
+    {
+     "id": "harry-potter-a-pop-up-book-82",
+     "score": 0.143
+    },
+    {
+     "id": "troublemaker-4",
+     "score": 0.126
+    }
+   ]
+  },
+  {
+   "id": "seriously-i-m-kidding-18",
+   "title": "Seriously...I'm Kidding",
+   "author": "Ellen DeGeneres",
+   "year": 2011,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Ellen DeGeneres.",
+   "cover_file": "seriously-i-m-kidding-18.jpg",
+   "rating": 3.72,
+   "ratings_count": 74358,
+   "also_liked": [
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.577
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.565
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.551
+    },
+    {
+     "id": "cash-62",
+     "score": 0.551
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.451
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.372
+    }
+   ]
+  },
+  {
+   "id": "who-s-afraid-of-virginia-woolf-64",
+   "title": "Who's Afraid Of Virginia Woolf",
+   "author": "Edward Albee",
+   "year": 1962,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Edward Albee.",
+   "cover_file": "who-s-afraid-of-virginia-woolf-64.jpg",
+   "rating": 4.09,
+   "ratings_count": 45045,
+   "also_liked": [
+    {
+     "id": "who-s-afraid-of-virginia-woolf-81",
+     "score": 1.0
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.375
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.366
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.36
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.323
+    },
+    {
+     "id": "m-train-47",
+     "score": 0.315
+    }
+   ]
+  },
+  {
+   "id": "love-is-a-mix-tape-67",
+   "title": "Love Is a Mix Tape",
+   "author": "Rob Sheffield",
+   "year": 2007,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Rob Sheffield.",
+   "cover_file": "love-is-a-mix-tape-67.jpg",
+   "rating": 3.83,
+   "ratings_count": 21971,
+   "also_liked": [
+    {
+     "id": "our-band-could-be-your-life-71",
+     "score": 0.454
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.424
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.389
+    },
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.386
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.365
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.358
+    }
+   ]
+  },
+  {
+   "id": "rosencrantz-and-guildenstern-are-dead-79",
+   "title": "Rosencrantz and Guildenstern Are Dead",
+   "author": "Tom Stoppard",
+   "year": 1966,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Tom Stoppard.",
+   "cover_file": "rosencrantz-and-guildenstern-are-dead-79.jpg",
+   "rating": 4.06,
+   "ratings_count": 67077,
+   "also_liked": [
+    {
+     "id": "arcadia-48",
+     "score": 0.316
+    },
+    {
+     "id": "me-talk-pretty-one-day-30",
+     "score": 0.24
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.201
+    },
+    {
+     "id": "poetics-1",
+     "score": 0.195
+    },
+    {
+     "id": "art-fear-68",
+     "score": 0.18
+    },
+    {
+     "id": "orthodoxy-76",
+     "score": 0.152
+    }
+   ]
+  },
+  {
+   "id": "my-name-is-red-55",
+   "title": "My Name Is Red",
+   "author": "Orhan Pamuk",
+   "year": 1998,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Orhan Pamuk.",
+   "cover_file": "my-name-is-red-55.jpg",
+   "rating": 3.83,
+   "ratings_count": 27314,
+   "also_liked": [
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.646
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.437
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.43
+    },
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.386
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.369
+    },
+    {
+     "id": "art-fear-68",
+     "score": 0.352
+    }
+   ]
+  },
+  {
+   "id": "yes-please-44",
+   "title": "Yes Please",
+   "author": "Amy Poehler",
+   "year": 2014,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Amy Poehler.",
+   "cover_file": "yes-please-44.jpg",
+   "rating": 3.81,
+   "ratings_count": 251082,
+   "also_liked": [
+    {
+     "id": "why-not-me-28",
+     "score": 0.613
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.515
+    },
+    {
+     "id": "the-story-of-art-46",
+     "score": 0.495
+    },
+    {
+     "id": "the-story-of-art-77",
+     "score": 0.495
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.354
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.354
+    }
+   ]
+  },
+  {
+   "id": "just-kids-12",
+   "title": "Just Kids",
+   "author": "Patti Smith",
+   "year": 2010,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Patti Smith.",
+   "cover_file": "just-kids-12.jpg",
+   "rating": 4.14,
+   "ratings_count": 106542,
+   "also_liked": [
+    {
+     "id": "the-diary-of-frida-kahlo-41",
+     "score": 0.592
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.528
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.521
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.471
+    },
+    {
+     "id": "cash-62",
+     "score": 0.47
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.444
+    }
+   ]
+  },
+  {
+   "id": "my-booky-wook-80",
+   "title": "My Booky Wook",
+   "author": "Russell Brand",
+   "year": 2007,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Russell Brand.",
+   "cover_file": "my-booky-wook-80.jpg",
+   "rating": 3.42,
+   "ratings_count": 16553,
+   "also_liked": [
+    {
+     "id": "daily-rituals-72",
+     "score": 0.882
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.872
+    },
+    {
+     "id": "cash-62",
+     "score": 0.796
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.687
+    },
+    {
+     "id": "seriously-i-m-kidding-18",
+     "score": 0.551
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.544
+    }
+   ]
+  },
+  {
+   "id": "cash-62",
+   "title": "Cash",
+   "author": "Johnny Cash",
+   "year": 1997,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Johnny Cash.",
+   "cover_file": "cash-62.jpg",
+   "rating": 4.08,
+   "ratings_count": 15113,
+   "also_liked": [
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.927
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.922
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.796
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.694
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.608
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.605
+    }
+   ]
+  },
+  {
+   "id": "darth-vader-and-son-26",
+   "title": "Darth Vader and Son",
+   "author": "Jeffrey Brown",
+   "year": 2012,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Jeffrey Brown.",
+   "cover_file": "darth-vader-and-son-26.jpg",
+   "rating": 4.14,
+   "ratings_count": 14005,
+   "also_liked": [
+    {
+     "id": "talking-as-fast-as-i-can-65",
+     "score": 0.658
+    },
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-63",
+     "score": 0.204
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.18
+    },
+    {
+     "id": "yes-please-44",
+     "score": 0.143
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.12
+    },
+    {
+     "id": "the-lord-of-the-rings-sketchbook-45",
+     "score": 0.119
+    }
+   ]
+  },
+  {
+   "id": "i-m-with-the-band-22",
+   "title": "I'm with the Band",
+   "author": "Pamela Des Barres",
+   "year": 1987,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Pamela Des Barres.",
+   "cover_file": "i-m-with-the-band-22.jpg",
+   "rating": 3.67,
+   "ratings_count": 11172,
+   "also_liked": [
+    {
+     "id": "arcadia-48",
+     "score": 0.272
+    },
+    {
+     "id": "art-fear-68",
+     "score": 0.271
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.269
+    },
+    {
+     "id": "amusing-ourselves-to-death-8",
+     "score": 0.254
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.244
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.211
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender-the-rift-part--31",
+   "title": "Avatar: The Last Airbender#the Rift Part 1",
+   "author": "Gene Luen Yang",
+   "year": 2014,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Gene Luen Yang.",
+   "cover_file": "avatar-the-last-airbender-the-rift-part--31.jpg",
+   "rating": 4.33,
+   "ratings_count": 10560,
+   "also_liked": [
+    {
+     "id": "as-you-wish-78",
+     "score": 0.786
+    },
+    {
+     "id": "this-is-your-brain-on-music-5",
+     "score": 0.48
+    },
+    {
+     "id": "life-49",
+     "score": 0.447
+    }
+   ]
+  },
+  {
+   "id": "the-lord-of-the-rings-sketchbook-45",
+   "title": "The Lord of the Rings Sketchbook",
+   "author": "Alan Lee",
+   "year": 2005,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Alan Lee.",
+   "cover_file": "the-lord-of-the-rings-sketchbook-45.jpg",
+   "rating": 4.26,
+   "ratings_count": 9067,
+   "also_liked": [
+    {
+     "id": "scar-tissue-70",
+     "score": 0.136
+    },
+    {
+     "id": "darth-vader-and-son-26",
+     "score": 0.119
+    },
+    {
+     "id": "just-kids-12",
+     "score": 0.117
+    }
+   ]
+  },
+  {
+   "id": "alive-73",
+   "title": "Alive",
+   "author": "Piers Paul Read",
+   "year": 1974,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Piers Paul Read.",
+   "cover_file": "alive-73.jpg",
+   "rating": 4.08,
+   "ratings_count": 49300,
+   "also_liked": [
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.389
+    },
+    {
+     "id": "life-49",
+     "score": 0.243
+    },
+    {
+     "id": "the-princess-diarist-52",
+     "score": 0.225
+    },
+    {
+     "id": "i-m-with-the-band-22",
+     "score": 0.201
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.199
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.196
+    }
+   ]
+  },
+  {
+   "id": "understanding-comics-15",
+   "title": "Understanding Comics",
+   "author": "Scott McCloud",
+   "year": 1993,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Scott McCloud.",
+   "cover_file": "understanding-comics-15.jpg",
+   "rating": 3.98,
+   "ratings_count": 77277,
+   "also_liked": [
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.385
+    },
+    {
+     "id": "the-complete-persepolis-83",
+     "score": 0.383
+    },
+    {
+     "id": "an-illustrated-life-37",
+     "score": 0.383
+    },
+    {
+     "id": "how-music-works-54",
+     "score": 0.287
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.285
+    },
+    {
+     "id": "the-design-of-everyday-things-50",
+     "score": 0.272
+    }
+   ]
+  },
+  {
+   "id": "the-story-of-art-77",
+   "title": "The Story of Art",
+   "author": "Leonie Gombrich",
+   "year": 1950,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Leonie Gombrich.",
+   "cover_file": "the-story-of-art-77.jpg",
+   "rating": 3.83,
+   "ratings_count": 164708,
+   "also_liked": [
+    {
+     "id": "the-story-of-art-46",
+     "score": 1.0
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.902
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.581
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.523
+    },
+    {
+     "id": "yes-please-44",
+     "score": 0.495
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.477
+    }
+   ]
+  },
+  {
+   "id": "modern-romance-36",
+   "title": "Modern Romance",
+   "author": "Aziz Ansari",
+   "year": 2015,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Aziz Ansari.",
+   "cover_file": "modern-romance-36.jpg",
+   "rating": 3.85,
+   "ratings_count": 94231,
+   "also_liked": [
+    {
+     "id": "why-not-me-28",
+     "score": 0.69
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.477
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.477
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.417
+    },
+    {
+     "id": "talking-as-fast-as-i-can-65",
+     "score": 0.394
+    },
+    {
+     "id": "troublemaker-4",
+     "score": 0.355
+    }
+   ]
+  },
+  {
+   "id": "waiting-for-godot-9",
+   "title": "Waiting for Godot",
+   "author": "Samuel Beckett",
+   "year": 1952,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Samuel Beckett.",
+   "cover_file": "waiting-for-godot-9.jpg",
+   "rating": 3.81,
+   "ratings_count": 98950,
+   "also_liked": [
+    {
+     "id": "poetics-1",
+     "score": 0.34
+    },
+    {
+     "id": "the-divine-comedy-6",
+     "score": 0.29
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.207
+    },
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.2
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.183
+    },
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.161
+    }
+   ]
+  },
+  {
+   "id": "girl-in-a-band-53",
+   "title": "Girl in a Band",
+   "author": "Kim Gordon",
+   "year": 2015,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Kim Gordon.",
+   "cover_file": "girl-in-a-band-53.jpg",
+   "rating": 3.58,
+   "ratings_count": 14491,
+   "also_liked": [
+    {
+     "id": "scrappy-little-nobody-34",
+     "score": 0.542
+    },
+    {
+     "id": "fantastic-beasts-and-where-to-find-them-21",
+     "score": 0.476
+    },
+    {
+     "id": "the-design-of-everyday-things-50",
+     "score": 0.202
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.169
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.164
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.162
+    }
+   ]
+  },
+  {
+   "id": "why-not-me-28",
+   "title": "Why Not Me?",
+   "author": "Mindy Kaling",
+   "year": 2015,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Mindy Kaling.",
+   "cover_file": "why-not-me-28.jpg",
+   "rating": 3.89,
+   "ratings_count": 74199,
+   "also_liked": [
+    {
+     "id": "modern-romance-36",
+     "score": 0.69
+    },
+    {
+     "id": "yes-please-44",
+     "score": 0.613
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.483
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.483
+    },
+    {
+     "id": "scrappy-little-nobody-34",
+     "score": 0.379
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.335
+    }
+   ]
+  },
+  {
+   "id": "the-celestine-prophecy-40",
+   "title": "The Celestine Prophecy",
+   "author": "James Redfield",
+   "year": 1993,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par James Redfield.",
+   "cover_file": "the-celestine-prophecy-40.jpg",
+   "rating": 3.6,
+   "ratings_count": 72675,
+   "also_liked": [
+    {
+     "id": "change-your-thoughts-change-your-life-13",
+     "score": 0.512
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.24
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.215
+    },
+    {
+     "id": "this-is-your-brain-on-music-5",
+     "score": 0.21
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.208
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.174
+    }
+   ]
+  },
+  {
+   "id": "this-is-your-brain-on-music-5",
+   "title": "This Is Your Brain On Music",
+   "author": "Daniel J. Levitin",
+   "year": 2006,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Daniel J. Levitin.",
+   "cover_file": "this-is-your-brain-on-music-5.jpg",
+   "rating": 3.86,
+   "ratings_count": 37465,
+   "also_liked": [
+    {
+     "id": "life-49",
+     "score": 0.744
+    },
+    {
+     "id": "avatar-the-last-airbender-the-rift-part--31",
+     "score": 0.48
+    },
+    {
+     "id": "as-you-wish-78",
+     "score": 0.398
+    },
+    {
+     "id": "change-your-thoughts-change-your-life-13",
+     "score": 0.288
+    },
+    {
+     "id": "i-am-ozzy-38",
+     "score": 0.229
+    },
+    {
+     "id": "the-celestine-prophecy-40",
+     "score": 0.21
+    }
+   ]
+  },
+  {
+   "id": "orthodoxy-76",
+   "title": "Orthodoxy",
+   "author": "G. K. Chesterton",
+   "year": 1908,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par G. K. Chesterton.",
+   "cover_file": "orthodoxy-76.jpg",
+   "rating": 4.23,
+   "ratings_count": 18303,
+   "also_liked": [
+    {
+     "id": "an-illustrated-life-37",
+     "score": 0.197
+    },
+    {
+     "id": "cash-62",
+     "score": 0.186
+    },
+    {
+     "id": "creativity-inc-25",
+     "score": 0.183
+    },
+    {
+     "id": "rosencrantz-and-guildenstern-are-dead-79",
+     "score": 0.152
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.145
+    },
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.129
+    }
+   ]
+  },
+  {
+   "id": "palestine-39",
+   "title": "Palestine",
+   "author": "Joe Sacco",
+   "year": 1996,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Joe Sacco.",
+   "cover_file": "palestine-39.jpg",
+   "rating": 4.2,
+   "ratings_count": 9823,
+   "also_liked": [
+    {
+     "id": "the-complete-persepolis-83",
+     "score": 0.462
+    },
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.383
+    },
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.36
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.358
+    },
+    {
+     "id": "creativity-inc-25",
+     "score": 0.355
+    },
+    {
+     "id": "our-band-could-be-your-life-71",
+     "score": 0.329
+    }
+   ]
+  },
+  {
+   "id": "moab-is-my-washpot-35",
+   "title": "Moab Is My Washpot",
+   "author": "Stephen Fry",
+   "year": 1997,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Stephen Fry.",
+   "cover_file": "moab-is-my-washpot-35.jpg",
+   "rating": 3.98,
+   "ratings_count": 14403,
+   "also_liked": [
+    {
+     "id": "daily-rituals-72",
+     "score": 0.984
+    },
+    {
+     "id": "cash-62",
+     "score": 0.927
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.872
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.793
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.65
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.612
+    }
+   ]
+  },
+  {
+   "id": "humans-of-new-york-16",
+   "title": "Humans of New York",
+   "author": "Brandon Stanton",
+   "year": 2013,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Brandon Stanton.",
+   "cover_file": "humans-of-new-york-16.jpg",
+   "rating": 4.5,
+   "ratings_count": 12614,
+   "also_liked": [
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.327
+    },
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.31
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.271
+    },
+    {
+     "id": "just-kids-12",
+     "score": 0.247
+    },
+    {
+     "id": "troublemaker-4",
+     "score": 0.239
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.237
+    }
+   ]
+  },
+  {
+   "id": "the-creative-license-56",
+   "title": "The Creative License",
+   "author": "Danny Gregory",
+   "year": 2005,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Danny Gregory.",
+   "cover_file": "the-creative-license-56.jpg",
+   "rating": 3.93,
+   "ratings_count": 18139
+  },
+  {
+   "id": "scrappy-little-nobody-34",
+   "title": "Scrappy Little Nobody",
+   "author": "Anna Kendrick",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Anna Kendrick.",
+   "cover_file": "scrappy-little-nobody-34.jpg",
+   "rating": 3.91,
+   "ratings_count": 28719,
+   "also_liked": [
+    {
+     "id": "fantastic-beasts-and-where-to-find-them-21",
+     "score": 0.553
+    },
+    {
+     "id": "girl-in-a-band-53",
+     "score": 0.542
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.405
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.379
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.35
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.293
+    }
+   ]
+  },
+  {
+   "id": "on-photography-7",
+   "title": "On Photography",
+   "author": "Susan Sontag",
+   "year": 1973,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Susan Sontag.",
+   "cover_file": "on-photography-7.jpg",
+   "rating": 3.84,
+   "ratings_count": 22611,
+   "also_liked": [
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.676
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.631
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.556
+    },
+    {
+     "id": "the-story-of-art-46",
+     "score": 0.523
+    },
+    {
+     "id": "the-story-of-art-77",
+     "score": 0.523
+    },
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.43
+    }
+   ]
+  },
+  {
+   "id": "is-it-just-me-43",
+   "title": "Is it Just Me?",
+   "author": "Miranda Hart",
+   "year": 2012,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Miranda Hart.",
+   "cover_file": "is-it-just-me-43.jpg",
+   "rating": 3.8,
+   "ratings_count": 11626,
+   "also_liked": [
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.297
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.132
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.105
+    },
+    {
+     "id": "art-fear-68",
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "the-complete-maus-66",
+   "title": "The Complete MAUS",
+   "author": "Art Spiegelman",
+   "year": 1986,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Art Spiegelman.",
+   "cover_file": "the-complete-maus-66.jpg",
+   "rating": 4.53,
+   "ratings_count": 76785,
+   "also_liked": [
+    {
+     "id": "the-complete-persepolis-83",
+     "score": 0.544
+    },
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.402
+    },
+    {
+     "id": "understanding-comics-15",
+     "score": 0.385
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.383
+    },
+    {
+     "id": "how-music-works-54",
+     "score": 0.291
+    },
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.28
+    }
+   ]
+  },
+  {
+   "id": "scar-tissue-70",
+   "title": "Scar Tissue",
+   "author": "Anthony Kiedis",
+   "year": 2004,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Anthony Kiedis.",
+   "cover_file": "scar-tissue-70.jpg",
+   "rating": 4.1,
+   "ratings_count": 45203,
+   "also_liked": [
+    {
+     "id": "daily-rituals-72",
+     "score": 0.796
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.793
+    },
+    {
+     "id": "cash-62",
+     "score": 0.694
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.687
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.55
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.497
+    }
+   ]
+  },
+  {
+   "id": "wishful-drinking-27",
+   "title": "Wishful Drinking",
+   "author": "Carrie Fisher",
+   "year": 2008,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Carrie Fisher.",
+   "cover_file": "wishful-drinking-27.jpg",
+   "rating": 3.71,
+   "ratings_count": 29934,
+   "also_liked": [
+    {
+     "id": "daily-rituals-72",
+     "score": 0.625
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.612
+    },
+    {
+     "id": "cash-62",
+     "score": 0.608
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.538
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.497
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.402
+    }
+   ]
+  },
+  {
+   "id": "figure-drawing-for-all-it-s-worth-19",
+   "title": "Figure Drawing for All it's Worth",
+   "author": "Andrew Loomis",
+   "year": 1943,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Andrew Loomis.",
+   "cover_file": "figure-drawing-for-all-it-s-worth-19.jpg",
+   "rating": 3.99,
+   "ratings_count": 12735,
+   "also_liked": []
+  },
+  {
+   "id": "creativity-inc-25",
+   "title": "Creativity, Inc.",
+   "author": "Ed Catmull",
+   "year": 2009,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Ed Catmull.",
+   "cover_file": "creativity-inc-25.jpg",
+   "rating": 4.24,
+   "ratings_count": 25488,
+   "also_liked": [
+    {
+     "id": "palestine-39",
+     "score": 0.355
+    },
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-58",
+     "score": 0.324
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.205
+    },
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.197
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.195
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.195
+    }
+   ]
+  },
+  {
+   "id": "the-shock-of-the-new-69",
+   "title": "The Shock of the New",
+   "author": "Robert Hughes",
+   "year": 1980,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Robert Hughes.",
+   "cover_file": "the-shock-of-the-new-69.jpg",
+   "rating": 3.73,
+   "ratings_count": 21410,
+   "also_liked": [
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.651
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.504
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.483
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.474
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.462
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.437
+    }
+   ]
+  },
+  {
+   "id": "life-49",
+   "title": "Life",
+   "author": "Keith Richards",
+   "year": 2010,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Keith Richards.",
+   "cover_file": "life-49.jpg",
+   "rating": 3.84,
+   "ratings_count": 60409,
+   "also_liked": [
+    {
+     "id": "this-is-your-brain-on-music-5",
+     "score": 0.744
+    },
+    {
+     "id": "avatar-the-last-airbender-the-rift-part--31",
+     "score": 0.447
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.347
+    },
+    {
+     "id": "as-you-wish-78",
+     "score": 0.336
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.33
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.324
+    }
+   ]
+  },
+  {
+   "id": "change-your-thoughts-change-your-life-13",
+   "title": "Change Your Thoughts, Change Your Life",
+   "author": "Dr. Wayne W. Dyer",
+   "year": 1899,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Dr. Wayne W. Dyer.",
+   "cover_file": "change-your-thoughts-change-your-life-13.jpg",
+   "rating": 4.24,
+   "ratings_count": 11997,
+   "also_liked": [
+    {
+     "id": "the-celestine-prophecy-40",
+     "score": 0.512
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.443
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.349
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.335
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.289
+    },
+    {
+     "id": "this-is-your-brain-on-music-5",
+     "score": 0.288
+    }
+   ]
+  },
+  {
+   "id": "ways-of-seeing-24",
+   "title": "Ways of Seeing",
+   "author": "John Berger",
+   "year": 1972,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par John Berger.",
+   "cover_file": "ways-of-seeing-24.jpg",
+   "rating": 3.75,
+   "ratings_count": 155658,
+   "also_liked": [
+    {
+     "id": "the-story-of-art-77",
+     "score": 0.902
+    },
+    {
+     "id": "the-story-of-art-46",
+     "score": 0.902
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.631
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.626
+    },
+    {
+     "id": "yes-please-44",
+     "score": 0.515
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.498
+    }
+   ]
+  },
+  {
+   "id": "bossypants-3",
+   "title": "Bossypants",
+   "author": "Tina Fey",
+   "year": 2011,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Tina Fey.",
+   "cover_file": "bossypants-3.jpg",
+   "rating": 3.94,
+   "ratings_count": 506250,
+   "also_liked": [
+    {
+     "id": "yes-please-44",
+     "score": 0.317
+    },
+    {
+     "id": "me-talk-pretty-one-day-30",
+     "score": 0.315
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.253
+    },
+    {
+     "id": "the-diary-of-frida-kahlo-41",
+     "score": 0.212
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.203
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.203
+    }
+   ]
+  },
+  {
+   "id": "humans-of-new-york-stories-17",
+   "title": "Humans of New York: Stories",
+   "author": "Brandon Stanton",
+   "year": 2015,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Brandon Stanton.",
+   "cover_file": "humans-of-new-york-stories-17.jpg",
+   "rating": 4.5,
+   "ratings_count": 12527,
+   "also_liked": [
+    {
+     "id": "born-to-run-29",
+     "score": 0.296
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.273
+    },
+    {
+     "id": "talking-as-fast-as-i-can-65",
+     "score": 0.225
+    },
+    {
+     "id": "troublemaker-4",
+     "score": 0.205
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.187
+    },
+    {
+     "id": "humans-of-new-york-16",
+     "score": 0.16
+    }
+   ]
+  },
+  {
+   "id": "i-am-ozzy-38",
+   "title": "I Am Ozzy",
+   "author": "Ozzy Osbourne",
+   "year": 2009,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Ozzy Osbourne.",
+   "cover_file": "i-am-ozzy-38.jpg",
+   "rating": 4.05,
+   "ratings_count": 16922,
+   "also_liked": [
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.711
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.445
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.416
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.408
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.354
+    },
+    {
+     "id": "cash-62",
+     "score": 0.347
+    }
+   ]
+  },
+  {
+   "id": "amusing-ourselves-to-death-8",
+   "title": "Amusing Ourselves to Death",
+   "author": "Neil Postman",
+   "year": 1985,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Neil Postman.",
+   "cover_file": "amusing-ourselves-to-death-8.jpg",
+   "rating": 4.14,
+   "ratings_count": 9736,
+   "also_liked": [
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.351
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.295
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.261
+    },
+    {
+     "id": "i-m-with-the-band-22",
+     "score": 0.254
+    },
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.2
+    },
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.199
+    }
+   ]
+  },
+  {
+   "id": "the-divine-comedy-6",
+   "title": "The Divine Comedy",
+   "author": "Dante Alighieri",
+   "year": 1308,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Dante Alighieri.",
+   "cover_file": "the-divine-comedy-6.jpg",
+   "rating": 4.06,
+   "ratings_count": 74130,
+   "also_liked": [
+    {
+     "id": "poetics-1",
+     "score": 0.331
+    },
+    {
+     "id": "waiting-for-godot-9",
+     "score": 0.29
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.2
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.2
+    },
+    {
+     "id": "born-to-run-29",
+     "score": 0.195
+    },
+    {
+     "id": "the-princess-diarist-52",
+     "score": 0.157
+    }
+   ]
+  },
+  {
+   "id": "art-fear-68",
+   "title": "Art & Fear",
+   "author": "David Bayles",
+   "year": 1993,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par David Bayles.",
+   "cover_file": "art-fear-68.jpg",
+   "rating": 3.67,
+   "ratings_count": 47688,
+   "also_liked": [
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.352
+    },
+    {
+     "id": "arcadia-48",
+     "score": 0.314
+    },
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.3
+    },
+    {
+     "id": "who-s-afraid-of-virginia-woolf-64",
+     "score": 0.281
+    },
+    {
+     "id": "who-s-afraid-of-virginia-woolf-81",
+     "score": 0.281
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.275
+    }
+   ]
+  },
+  {
+   "id": "how-music-works-54",
+   "title": "How Music Works",
+   "author": "David Byrne",
+   "year": 2012,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par David Byrne.",
+   "cover_file": "how-music-works-54.jpg",
+   "rating": 3.95,
+   "ratings_count": 10163,
+   "also_liked": [
+    {
+     "id": "avatar-the-last-airbender-the-lost-adven-60",
+     "score": 0.504
+    },
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.444
+    },
+    {
+     "id": "harry-potter-a-pop-up-book-82",
+     "score": 0.412
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.297
+    },
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.291
+    },
+    {
+     "id": "understanding-comics-15",
+     "score": 0.287
+    }
+   ]
+  },
+  {
+   "id": "the-design-of-everyday-things-50",
+   "title": "The Design of Everyday Things",
+   "author": "Donald A. Norman",
+   "year": 1988,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Donald A. Norman.",
+   "cover_file": "the-design-of-everyday-things-50.jpg",
+   "rating": 4.18,
+   "ratings_count": 11838,
+   "also_liked": [
+    {
+     "id": "understanding-comics-15",
+     "score": 0.272
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.261
+    },
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.234
+    },
+    {
+     "id": "the-princess-diarist-52",
+     "score": 0.224
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.22
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.209
+    }
+   ]
+  },
+  {
+   "id": "the-story-of-art-46",
+   "title": "The Story of Art",
+   "author": "Ernst H. Gombrich",
+   "year": 1950,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Ernst H. Gombrich.",
+   "cover_file": "the-story-of-art-46.jpg",
+   "rating": 3.83,
+   "ratings_count": 164708,
+   "also_liked": [
+    {
+     "id": "the-story-of-art-77",
+     "score": 1.0
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.902
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.581
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.523
+    },
+    {
+     "id": "yes-please-44",
+     "score": 0.495
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.477
+    }
+   ]
+  },
+  {
+   "id": "daily-rituals-72",
+   "title": "Daily Rituals",
+   "author": "Mason Currey",
+   "year": 2013,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Mason Currey.",
+   "cover_file": "daily-rituals-72.jpg",
+   "rating": 3.66,
+   "ratings_count": 8565,
+   "also_liked": [
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.984
+    },
+    {
+     "id": "cash-62",
+     "score": 0.922
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.882
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.796
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.662
+    },
+    {
+     "id": "wishful-drinking-27",
+     "score": 0.625
+    }
+   ]
+  },
+  {
+   "id": "keys-to-drawing-61",
+   "title": "Keys to Drawing",
+   "author": "Dodson",
+   "year": 1985,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Dodson.",
+   "cover_file": "keys-to-drawing-61.jpg",
+   "rating": 4.0,
+   "ratings_count": 10004,
+   "also_liked": [
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.448
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.368
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.358
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.341
+    },
+    {
+     "id": "cash-62",
+     "score": 0.322
+    },
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.313
+    }
+   ]
+  },
+  {
+   "id": "the-complete-persepolis-83",
+   "title": "The Complete Persepolis",
+   "author": "Marjane Satrapi",
+   "year": 2003,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Marjane Satrapi.",
+   "cover_file": "the-complete-persepolis-83.jpg",
+   "rating": 4.36,
+   "ratings_count": 71353,
+   "also_liked": [
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.544
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.462
+    },
+    {
+     "id": "understanding-comics-15",
+     "score": 0.383
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.262
+    },
+    {
+     "id": "just-kids-12",
+     "score": 0.26
+    },
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.239
+    }
+   ]
+  },
+  {
+   "id": "the-diary-of-frida-kahlo-41",
+   "title": "The Diary of Frida Kahlo",
+   "author": "Carlos Fuentes",
+   "year": 1995,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Carlos Fuentes.",
+   "cover_file": "the-diary-of-frida-kahlo-41.jpg",
+   "rating": 3.88,
+   "ratings_count": 25038,
+   "also_liked": [
+    {
+     "id": "just-kids-12",
+     "score": 0.592
+    },
+    {
+     "id": "cash-62",
+     "score": 0.279
+    },
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.277
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.265
+    },
+    {
+     "id": "long-hard-road-out-of-hell-74",
+     "score": 0.233
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.219
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender-the-promise-pa-58",
+   "title": "Avatar: The Last Airbender# The Promise Part 1",
+   "author": "Michael Dante DiMartino",
+   "year": 2012,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Michael Dante DiMartino.",
+   "cover_file": "avatar-the-last-airbender-the-promise-pa-58.jpg",
+   "rating": 4.24,
+   "ratings_count": 18771,
+   "also_liked": [
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.508
+    },
+    {
+     "id": "creativity-inc-25",
+     "score": 0.324
+    },
+    {
+     "id": "avatar-the-last-airbender-the-lost-adven-60",
+     "score": 0.305
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.281
+    },
+    {
+     "id": "harry-potter-a-pop-up-book-82",
+     "score": 0.239
+    },
+    {
+     "id": "how-music-works-54",
+     "score": 0.228
+    }
+   ]
+  },
+  {
+   "id": "arcadia-48",
+   "title": "Arcadia",
+   "author": "Tom Stoppard",
+   "year": 1993,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Tom Stoppard.",
+   "cover_file": "arcadia-48.jpg",
+   "rating": 4.19,
+   "ratings_count": 15362,
+   "also_liked": [
+    {
+     "id": "cash-62",
+     "score": 0.324
+    },
+    {
+     "id": "rosencrantz-and-guildenstern-are-dead-79",
+     "score": 0.316
+    },
+    {
+     "id": "art-fear-68",
+     "score": 0.314
+    },
+    {
+     "id": "an-illustrated-life-37",
+     "score": 0.3
+    },
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.29
+    },
+    {
+     "id": "the-dirt-confessions-of-the-most-notorio-51",
+     "score": 0.279
+    }
+   ]
+  },
+  {
+   "id": "llama-llama-red-pajama-57",
+   "title": "Llama Llama Red Pajama",
+   "author": "Anna Dewdney",
+   "year": 2005,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Anna Dewdney.",
+   "cover_file": "llama-llama-red-pajama-57.jpg",
+   "rating": 4.27,
+   "ratings_count": 31129,
+   "also_liked": [
+    {
+     "id": "an-illustrated-life-37",
+     "score": 0.162
+    },
+    {
+     "id": "seriously-i-m-kidding-18",
+     "score": 0.128
+    },
+    {
+     "id": "othello-75",
+     "score": 0.123
+    },
+    {
+     "id": "keys-to-drawing-61",
+     "score": 0.104
+    }
+   ]
+  },
+  {
+   "id": "othello-75",
+   "title": "Othello",
+   "author": "William Shakespeare",
+   "year": 1603,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par William Shakespeare.",
+   "cover_file": "othello-75.jpg",
+   "rating": 3.88,
+   "ratings_count": 238875,
+   "also_liked": [
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.219
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.166
+    },
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.156
+    },
+    {
+     "id": "the-story-of-art-77",
+     "score": 0.138
+    },
+    {
+     "id": "the-story-of-art-46",
+     "score": 0.138
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.138
+    }
+   ]
+  },
+  {
+   "id": "the-letters-of-vincent-van-gogh-32",
+   "title": "The Letters of Vincent Van Gogh",
+   "author": "Vincent Van Gogh",
+   "year": 1914,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Vincent Van Gogh.",
+   "cover_file": "the-letters-of-vincent-van-gogh-32.jpg",
+   "rating": 3.99,
+   "ratings_count": 48040,
+   "also_liked": [
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.68
+    },
+    {
+     "id": "on-photography-7",
+     "score": 0.556
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.541
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.526
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.504
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.498
+    }
+   ]
+  },
+  {
+   "id": "the-work-of-art-in-the-age-of-mechanical-59",
+   "title": "The Work of Art in the Age of Mechanical Reproduction",
+   "author": "Walter Benjamin",
+   "year": 1936,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Walter Benjamin.",
+   "cover_file": "the-work-of-art-in-the-age-of-mechanical-59.jpg",
+   "rating": 4.05,
+   "ratings_count": 9875,
+   "also_liked": [
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.651
+    },
+    {
+     "id": "wall-and-piece-0",
+     "score": 0.527
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.526
+    },
+    {
+     "id": "change-your-thoughts-change-your-life-13",
+     "score": 0.443
+    },
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.437
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.432
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender-the-promise-pa-63",
+   "title": "Avatar: The Last Airbender# The Promise Part 2",
+   "author": "Gene Luen Yang",
+   "year": 2012,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Gene Luen Yang.",
+   "cover_file": "avatar-the-last-airbender-the-promise-pa-63.jpg",
+   "rating": 4.43,
+   "ratings_count": 12220,
+   "also_liked": [
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.346
+    },
+    {
+     "id": "our-band-could-be-your-life-71",
+     "score": 0.262
+    },
+    {
+     "id": "m-train-47",
+     "score": 0.25
+    },
+    {
+     "id": "darth-vader-and-son-26",
+     "score": 0.204
+    },
+    {
+     "id": "how-music-works-54",
+     "score": 0.162
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.161
+    }
+   ]
+  },
+  {
+   "id": "an-illustrated-life-37",
+   "title": "An Illustrated Life",
+   "author": "Danny Gregory",
+   "year": 2008,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Danny Gregory.",
+   "cover_file": "an-illustrated-life-37.jpg",
+   "rating": 3.72,
+   "ratings_count": 15601,
+   "also_liked": [
+    {
+     "id": "the-gashlycrumb-tinies-33",
+     "score": 0.436
+    },
+    {
+     "id": "understanding-comics-15",
+     "score": 0.383
+    },
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.323
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.301
+    },
+    {
+     "id": "arcadia-48",
+     "score": 0.3
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.243
+    }
+   ]
+  },
+  {
+   "id": "born-to-run-29",
+   "title": "Born to Run",
+   "author": "Bruce Springsteen",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Bruce Springsteen.",
+   "cover_file": "born-to-run-29.jpg",
+   "rating": 4.18,
+   "ratings_count": 14276,
+   "also_liked": [
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.527
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.393
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.393
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.326
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.325
+    },
+    {
+     "id": "humans-of-new-york-stories-17",
+     "score": 0.296
+    }
+   ]
+  },
+  {
+   "id": "poetics-1",
+   "title": "Poetics",
+   "author": "Aristotle",
+   "year": -335,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Aristotle.",
+   "cover_file": "poetics-1.jpg",
+   "rating": 3.81,
+   "ratings_count": 10347,
+   "also_liked": [
+    {
+     "id": "waiting-for-godot-9",
+     "score": 0.34
+    },
+    {
+     "id": "the-divine-comedy-6",
+     "score": 0.331
+    },
+    {
+     "id": "how-music-works-54",
+     "score": 0.212
+    },
+    {
+     "id": "avatar-the-last-airbender-the-lost-adven-60",
+     "score": 0.2
+    },
+    {
+     "id": "the-complete-persepolis-83",
+     "score": 0.198
+    },
+    {
+     "id": "rosencrantz-and-guildenstern-are-dead-79",
+     "score": 0.195
+    }
+   ]
+  },
+  {
+   "id": "the-princess-diarist-52",
+   "title": "The Princess Diarist",
+   "author": "Carrie Fisher",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Carrie Fisher.",
+   "cover_file": "the-princess-diarist-52.jpg",
+   "rating": 3.66,
+   "ratings_count": 18655,
+   "also_liked": [
+    {
+     "id": "alive-73",
+     "score": 0.225
+    },
+    {
+     "id": "the-design-of-everyday-things-50",
+     "score": 0.224
+    },
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.176
+    },
+    {
+     "id": "the-divine-comedy-6",
+     "score": 0.157
+    },
+    {
+     "id": "the-ocean-at-the-end-of-the-lane-14",
+     "score": 0.139
+    },
+    {
+     "id": "cash-62",
+     "score": 0.133
+    }
+   ]
+  },
+  {
+   "id": "fantastic-beasts-and-where-to-find-them-21",
+   "title": "Fantastic Beasts and Where to Find Them",
+   "author": "J. K. Rowling",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par J. K. Rowling.",
+   "cover_file": "fantastic-beasts-and-where-to-find-them-21.jpg",
+   "rating": 4.41,
+   "ratings_count": 18290,
+   "also_liked": [
+    {
+     "id": "scrappy-little-nobody-34",
+     "score": 0.553
+    },
+    {
+     "id": "girl-in-a-band-53",
+     "score": 0.476
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.201
+    },
+    {
+     "id": "talking-as-fast-as-i-can-65",
+     "score": 0.176
+    },
+    {
+     "id": "humans-of-new-york-16",
+     "score": 0.142
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.138
+    }
+   ]
+  },
+  {
+   "id": "concerning-the-spiritual-in-art-2",
+   "title": "Concerning the Spiritual in Art",
+   "author": "Wassily Kandinsky",
+   "year": 1912,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Wassily Kandinsky.",
+   "cover_file": "concerning-the-spiritual-in-art-2.jpg",
+   "rating": 3.81,
+   "ratings_count": 56444,
+   "also_liked": [
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.646
+    },
+    {
+     "id": "the-letters-of-vincent-van-gogh-32",
+     "score": 0.541
+    },
+    {
+     "id": "the-shock-of-the-new-69",
+     "score": 0.483
+    },
+    {
+     "id": "the-work-of-art-in-the-age-of-mechanical-59",
+     "score": 0.432
+    },
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.424
+    },
+    {
+     "id": "ways-of-seeing-24",
+     "score": 0.407
+    }
+   ]
+  },
+  {
+   "id": "hamilton-the-revolution-23",
+   "title": "Hamilton: The Revolution",
+   "author": "Lin-Manuel Miranda",
+   "year": 2016,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Lin-Manuel Miranda.",
+   "cover_file": "hamilton-the-revolution-23.jpg",
+   "rating": 4.47,
+   "ratings_count": 24800,
+   "also_liked": [
+    {
+     "id": "hamilton-11",
+     "score": 1.0
+    },
+    {
+     "id": "why-not-me-28",
+     "score": 0.483
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.477
+    },
+    {
+     "id": "not-my-father-s-son-20",
+     "score": 0.442
+    },
+    {
+     "id": "born-to-run-29",
+     "score": 0.393
+    },
+    {
+     "id": "troublemaker-4",
+     "score": 0.376
+    }
+   ]
+  },
+  {
+   "id": "long-hard-road-out-of-hell-74",
+   "title": "Long Hard Road Out Of Hell",
+   "author": "Marilyn Manson",
+   "year": 1998,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Marilyn Manson.",
+   "cover_file": "long-hard-road-out-of-hell-74.jpg",
+   "rating": 3.88,
+   "ratings_count": 19011,
+   "also_liked": [
+    {
+     "id": "i-am-ozzy-38",
+     "score": 0.711
+    },
+    {
+     "id": "daily-rituals-72",
+     "score": 0.662
+    },
+    {
+     "id": "moab-is-my-washpot-35",
+     "score": 0.65
+    },
+    {
+     "id": "cash-62",
+     "score": 0.605
+    },
+    {
+     "id": "scar-tissue-70",
+     "score": 0.55
+    },
+    {
+     "id": "my-booky-wook-80",
+     "score": 0.544
+    }
+   ]
+  },
+  {
+   "id": "harry-potter-a-pop-up-book-82",
+   "title": "Harry Potter: A Pop-Up Book",
+   "author": "Bruce Foster",
+   "year": 2010,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Bruce Foster.",
+   "cover_file": "harry-potter-a-pop-up-book-82.jpg",
+   "rating": 4.55,
+   "ratings_count": 22847,
+   "also_liked": [
+    {
+     "id": "how-music-works-54",
+     "score": 0.412
+    },
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.329
+    },
+    {
+     "id": "avatar-the-last-airbender-the-lost-adven-60",
+     "score": 0.253
+    },
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-58",
+     "score": 0.239
+    },
+    {
+     "id": "understanding-comics-15",
+     "score": 0.158
+    },
+    {
+     "id": "the-design-of-everyday-things-50",
+     "score": 0.156
+    }
+   ]
+  },
+  {
+   "id": "not-my-father-s-son-20",
+   "title": "Not My Father's Son",
+   "author": "Alan Cumming",
+   "year": 2014,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Alan Cumming.",
+   "cover_file": "not-my-father-s-son-20.jpg",
+   "rating": 4.0,
+   "ratings_count": 11436,
+   "also_liked": [
+    {
+     "id": "born-to-run-29",
+     "score": 0.527
+    },
+    {
+     "id": "m-train-47",
+     "score": 0.464
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.442
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.442
+    },
+    {
+     "id": "modern-romance-36",
+     "score": 0.417
+    },
+    {
+     "id": "scrappy-little-nobody-34",
+     "score": 0.405
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender-the-lost-adven-60",
+   "title": "Avatar: The Last Airbender# The Lost Adventures",
+   "author": "May Chan",
+   "year": 2011,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par May Chan.",
+   "cover_file": "avatar-the-last-airbender-the-lost-adven-60.jpg",
+   "rating": 4.41,
+   "ratings_count": 14288,
+   "also_liked": [
+    {
+     "id": "how-music-works-54",
+     "score": 0.504
+    },
+    {
+     "id": "avatar-the-last-airbender-the-search-par-42",
+     "score": 0.476
+    },
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-58",
+     "score": 0.305
+    },
+    {
+     "id": "harry-potter-a-pop-up-book-82",
+     "score": 0.253
+    },
+    {
+     "id": "poetics-1",
+     "score": 0.2
+    },
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.19
+    }
+   ]
+  },
+  {
+   "id": "our-band-could-be-your-life-71",
+   "title": "Our Band Could Be Your Life",
+   "author": "Michael Azerrad",
+   "year": 2001,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Michael Azerrad.",
+   "cover_file": "our-band-could-be-your-life-71.jpg",
+   "rating": 4.2,
+   "ratings_count": 10562,
+   "also_liked": [
+    {
+     "id": "love-is-a-mix-tape-67",
+     "score": 0.454
+    },
+    {
+     "id": "palestine-39",
+     "score": 0.329
+    },
+    {
+     "id": "the-fry-chronicles-10",
+     "score": 0.295
+    },
+    {
+     "id": "avatar-the-last-airbender-the-promise-pa-63",
+     "score": 0.262
+    },
+    {
+     "id": "my-name-is-red-55",
+     "score": 0.251
+    },
+    {
+     "id": "concerning-the-spiritual-in-art-2",
+     "score": 0.208
+    }
+   ]
+  },
+  {
+   "id": "the-ocean-at-the-end-of-the-lane-14",
+   "title": "The Ocean at the End of the Lane",
+   "author": "Neil Gaiman",
+   "year": 2013,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Neil Gaiman.",
+   "cover_file": "the-ocean-at-the-end-of-the-lane-14.jpg",
+   "rating": 3.99,
+   "ratings_count": 293844,
+   "also_liked": [
+    {
+     "id": "modern-romance-36",
+     "score": 0.213
+    },
+    {
+     "id": "creativity-inc-25",
+     "score": 0.194
+    },
+    {
+     "id": "hamilton-11",
+     "score": 0.183
+    },
+    {
+     "id": "hamilton-the-revolution-23",
+     "score": 0.183
+    },
+    {
+     "id": "born-to-run-29",
+     "score": 0.152
+    },
+    {
+     "id": "the-princess-diarist-52",
+     "score": 0.139
+    }
+   ]
+  },
+  {
+   "id": "the-dirt-confessions-of-the-most-notorio-51",
+   "title": "The Dirt : Confessions of the Most Notorious Rock Band",
+   "author": "Neil Strauss",
+   "year": 2001,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Neil Strauss.",
+   "cover_file": "the-dirt-confessions-of-the-most-notorio-51.jpg",
+   "rating": 4.16,
+   "ratings_count": 22482,
+   "also_liked": [
+    {
+     "id": "arcadia-48",
+     "score": 0.279
+    },
+    {
+     "id": "cash-62",
+     "score": 0.267
+    },
+    {
+     "id": "an-illustrated-life-37",
+     "score": 0.154
+    },
+    {
+     "id": "me-talk-pretty-one-day-30",
+     "score": 0.138
+    },
+    {
+     "id": "rosencrantz-and-guildenstern-are-dead-79",
+     "score": 0.136
+    },
+    {
+     "id": "the-complete-maus-66",
+     "score": 0.133
+    }
+   ]
+  },
+  {
+   "id": "faber-piano-adventures-100",
+   "title": "Faber Piano Adventures",
+   "author": "Nancy Faber",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Nancy Faber.",
+   "cover_file": "faber-piano-adventures-100.jpg"
+  },
+  {
+   "id": "domino-the-book-of-decorating-97",
+   "title": "Domino: the Book of Decorating",
+   "author": "Deborah Needleman",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Deborah Needleman.",
+   "cover_file": "domino-the-book-of-decorating-97.jpg"
+  },
+  {
+   "id": "a-world-history-of-art-93",
+   "title": "A World History of Art",
+   "author": "Hugh Honour",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Hugh Honour.",
+   "cover_file": "a-world-history-of-art-93.jpg"
+  },
+  {
+   "id": "piano-adventures-lesson-book-level-2a-88",
+   "title": "Piano Adventures - Lesson Book - Level 2A",
+   "author": "Nancy Faber",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Nancy Faber.",
+   "cover_file": "piano-adventures-lesson-book-level-2a-88.jpg"
+  },
+  {
+   "id": "colored-pencil-painting-bible-95",
+   "title": "Colored Pencil Painting Bible",
+   "author": "Alyona Nickelsen",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Alyona Nickelsen.",
+   "cover_file": "colored-pencil-painting-bible-95.jpg"
+  },
+  {
+   "id": "music-theory-for-dummies-104",
+   "title": "Music Theory For Dummies",
+   "author": "Michael Pilhofer",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Michael Pilhofer.",
+   "cover_file": "music-theory-for-dummies-104.jpg"
+  },
+  {
+   "id": "the-steampunk-tarot-85",
+   "title": "The Steampunk Tarot",
+   "author": "Barbara Moore",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Barbara Moore.",
+   "cover_file": "the-steampunk-tarot-85.jpg"
+  },
+  {
+   "id": "aural-training-in-practice-abrsm-grades--90",
+   "title": "Aural Training in Practice, ABRSM Grades 4 & 5, with CD",
+   "author": "John Holmes",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par John Holmes.",
+   "cover_file": "aural-training-in-practice-abrsm-grades--90.jpg"
+  },
+  {
+   "id": "the-medium-is-the-massage-98",
+   "title": "The Medium is the Massage",
+   "author": "John Berger",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par John Berger.",
+   "cover_file": "the-medium-is-the-massage-98.jpg"
+  },
+  {
+   "id": "alfred-s-basic-piano-prep-course-lesson--103",
+   "title": "Alfred's Basic Piano Prep Course Lesson Book, Bk C",
+   "author": "Willard A Palmer",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Willard A Palmer.",
+   "cover_file": "alfred-s-basic-piano-prep-course-lesson--103.jpg"
+  },
+  {
+   "id": "one-direction-who-we-are-84",
+   "title": "One Direction: Who We Are",
+   "author": "One Direction",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par One Direction.",
+   "cover_file": "one-direction-who-we-are-84.jpg"
+  },
+  {
+   "id": "paisley-designs-coloring-book-101",
+   "title": "Paisley Designs Coloring Book",
+   "author": "Marty Noble",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Marty Noble.",
+   "cover_file": "paisley-designs-coloring-book-101.jpg"
+  },
+  {
+   "id": "alfred-s-basic-piano-prep-course-lesson--105",
+   "title": "Alfred's Basic Piano Prep Course Lesson Book, Bk B",
+   "author": "Willard A Palmer",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Willard A Palmer.",
+   "cover_file": "alfred-s-basic-piano-prep-course-lesson--105.jpg"
+  },
+  {
+   "id": "the-sick-rose-91",
+   "title": "The Sick Rose",
+   "author": "Richard Barnett",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Richard Barnett.",
+   "cover_file": "the-sick-rose-91.jpg"
+  },
+  {
+   "id": "shit-happens-99",
+   "title": "Shit Happens!",
+   "author": "James Alexander",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par James Alexander.",
+   "cover_file": "shit-happens-99.jpg"
+  },
+  {
+   "id": "russian-criminal-tattoo-encyclopaedia-vo-89",
+   "title": "Russian Criminal Tattoo Encyclopaedia Volume II",
+   "author": "Danzig Baldaev",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Danzig Baldaev.",
+   "cover_file": "russian-criminal-tattoo-encyclopaedia-vo-89.jpg"
+  },
+  {
+   "id": "piano-scales-arpeggios-grade-7-94",
+   "title": "Piano Scales & Arpeggios, Grade 7",
+   "author": "ABRSM",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par ABRSM.",
+   "cover_file": "piano-scales-arpeggios-grade-7-94.jpg"
+  },
+  {
+   "id": "carl-czerny-87",
+   "title": "Carl Czerny",
+   "author": "Carl Czerny",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Carl Czerny.",
+   "cover_file": "carl-czerny-87.jpg"
+  },
+  {
+   "id": "the-lego-neighborhood-book-96",
+   "title": "The Lego Neighborhood Book",
+   "author": "Brian Lyles",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Brian Lyles.",
+   "cover_file": "the-lego-neighborhood-book-96.jpg"
+  },
+  {
+   "id": "the-sartorialist-the-sartorialist-volume-86",
+   "title": "The Sartorialist (The Sartorialist Volume 1)",
+   "author": "Scott Schuman",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Scott Schuman.",
+   "cover_file": "the-sartorialist-the-sartorialist-volume-86.jpg"
+  },
+  {
+   "id": "improve-your-sight-reading-piano-grade-2-92",
+   "title": "Improve your sight-reading! Piano Grade 2",
+   "author": "Paul Harris",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Paul Harris.",
+   "cover_file": "improve-your-sight-reading-piano-grade-2-92.jpg"
+  },
+  {
+   "id": "365-days-of-art-102",
+   "title": "365 Days of Art",
+   "author": "Lorna Scobie",
+   "year": null,
+   "genre": "Art Photography",
+   "themes": [
+    "art",
+    "photography"
+   ],
+   "description": "Livre de la catégorie Art Photography, écrit par Lorna Scobie.",
+   "cover_file": "365-days-of-art-102.jpg"
+  }
+ ],
+ "theme_groups": {
+  "Art Photography": [
+   "art",
+   "photography"
+  ]
+ }
+}

@@ -1,0 +1,193 @@
+# Liste des livres célèbres à importer depuis Open Library
+# Format : Titre | Auteur | Genre
+# - Une ligne par livre. Les lignes qui commencent par # sont ignorées.
+# - Vous pouvez ajouter vos propres livres à la fin, puis relancer :
+#       python build_famous_catalog.py
+#   (les livres déjà téléchargés ne sont pas retéléchargés)
+# - Genres reconnus par l'application : Développement personnel, Psychologie, Business & Finance,
+#   Philosophie, Essai historique, Fantasy, Science-fiction, Dystopie, Policier, Thriller,
+#   Roman classique, Romance classique, Roman contemporain, Aventure, Horreur gothique,
+#   Conte philosophique, Conte initiatique, Poésie, Biographie
+
+# ---------- Développement personnel ----------
+Surrounded by Idiots | Thomas Erikson | Développement personnel
+Atomic Habits | James Clear | Développement personnel
+The 7 Habits of Highly Effective People | Stephen R. Covey | Développement personnel
+How to Win Friends and Influence People | Dale Carnegie | Développement personnel
+The Subtle Art of Not Giving a F*ck | Mark Manson | Développement personnel
+The Power of Now | Eckhart Tolle | Développement personnel
+The 48 Laws of Power | Robert Greene | Développement personnel
+The Four Agreements | Don Miguel Ruiz | Développement personnel
+Ikigai | Héctor García | Développement personnel
+Deep Work | Cal Newport | Développement personnel
+The Miracle Morning | Hal Elrod | Développement personnel
+Can't Hurt Me | David Goggins | Développement personnel
+The 5 Second Rule | Mel Robbins | Développement personnel
+Mindset | Carol S. Dweck | Développement personnel
+The Power of Habit | Charles Duhigg | Développement personnel
+Make Your Bed | William H. McRaven | Développement personnel
+Grit | Angela Duckworth | Développement personnel
+The Art of War | Sun Tzu | Philosophie
+Essentialism | Greg McKeown | Développement personnel
+The Courage to Be Disliked | Ichiro Kishimi | Développement personnel
+The Mountain Is You | Brianna Wiest | Développement personnel
+Don't Believe Everything You Think | Joseph Nguyen | Développement personnel
+Eat That Frog! | Brian Tracy | Développement personnel
+The Let Them Theory | Mel Robbins | Développement personnel
+Who Moved My Cheese? | Spencer Johnson | Développement personnel
+The Monk Who Sold His Ferrari | Robin Sharma | Développement personnel
+The 5 AM Club | Robin Sharma | Développement personnel
+Ego Is the Enemy | Ryan Holiday | Développement personnel
+The Obstacle Is the Way | Ryan Holiday | Développement personnel
+Emotional Intelligence | Daniel Goleman | Psychologie
+Quiet | Susan Cain | Psychologie
+Influence | Robert B. Cialdini | Psychologie
+Thinking, Fast and Slow | Daniel Kahneman | Psychologie
+Man's Search for Meaning | Viktor E. Frankl | Psychologie
+The Body Keeps the Score | Bessel van der Kolk | Psychologie
+Attached | Amir Levine | Psychologie
+The Five Love Languages | Gary Chapman | Psychologie
+Never Split the Difference | Chris Voss | Psychologie
+Start with Why | Simon Sinek | Business & Finance
+
+# ---------- Business & Finance ----------
+Rich Dad Poor Dad | Robert T. Kiyosaki | Business & Finance
+Think and Grow Rich | Napoleon Hill | Business & Finance
+The Psychology of Money | Morgan Housel | Business & Finance
+The Richest Man in Babylon | George S. Clason | Business & Finance
+The Intelligent Investor | Benjamin Graham | Business & Finance
+Zero to One | Peter Thiel | Business & Finance
+The Lean Startup | Eric Ries | Business & Finance
+Good to Great | Jim Collins | Business & Finance
+The 4-Hour Workweek | Timothy Ferriss | Business & Finance
+The Millionaire Next Door | Thomas J. Stanley | Business & Finance
+Steve Jobs | Walter Isaacson | Biographie
+Elon Musk | Walter Isaacson | Biographie
+Shoe Dog | Phil Knight | Biographie
+Becoming | Michelle Obama | Biographie
+The Diary of a Young Girl | Anne Frank | Biographie
+Long Walk to Freedom | Nelson Mandela | Biographie
+I Am Malala | Malala Yousafzai | Biographie
+Educated | Tara Westover | Biographie
+
+# ---------- Essais ----------
+Sapiens | Yuval Noah Harari | Essai historique
+Homo Deus | Yuval Noah Harari | Essai historique
+21 Lessons for the 21st Century | Yuval Noah Harari | Essai historique
+Guns, Germs, and Steel | Jared Diamond | Essai historique
+A Brief History of Time | Stephen Hawking | Essai historique
+The Selfish Gene | Richard Dawkins | Essai historique
+Meditations | Marcus Aurelius | Philosophie
+The Prince | Niccolò Machiavelli | Philosophie
+Thus Spoke Zarathustra | Friedrich Nietzsche | Philosophie
+The Republic | Plato | Philosophie
+Le Mythe de Sisyphe | Albert Camus | Philosophie
+The Prophet | Kahlil Gibran | Poésie
+
+# ---------- Romans classiques ----------
+1984 | George Orwell | Dystopie
+Animal Farm | George Orwell | Dystopie
+Brave New World | Aldous Huxley | Dystopie
+Fahrenheit 451 | Ray Bradbury | Dystopie
+The Handmaid's Tale | Margaret Atwood | Dystopie
+The Hunger Games | Suzanne Collins | Dystopie
+Divergent | Veronica Roth | Dystopie
+The Great Gatsby | F. Scott Fitzgerald | Roman classique
+To Kill a Mockingbird | Harper Lee | Roman classique
+Pride and Prejudice | Jane Austen | Romance classique
+Jane Eyre | Charlotte Brontë | Romance classique
+Wuthering Heights | Emily Brontë | Romance classique
+The Catcher in the Rye | J. D. Salinger | Roman classique
+Of Mice and Men | John Steinbeck | Roman classique
+The Old Man and the Sea | Ernest Hemingway | Roman classique
+Crime and Punishment | Fyodor Dostoevsky | Roman classique
+The Brothers Karamazov | Fyodor Dostoevsky | Roman classique
+Anna Karenina | Leo Tolstoy | Romance classique
+War and Peace | Leo Tolstoy | Roman classique
+One Hundred Years of Solitude | Gabriel García Márquez | Roman classique
+The Picture of Dorian Gray | Oscar Wilde | Roman classique
+Moby Dick | Herman Melville | Aventure
+Don Quixote | Miguel de Cervantes | Aventure
+Les Misérables | Victor Hugo | Roman classique
+Notre-Dame de Paris | Victor Hugo | Roman classique
+Le Comte de Monte-Cristo | Alexandre Dumas | Aventure
+Les Trois Mousquetaires | Alexandre Dumas | Aventure
+Madame Bovary | Gustave Flaubert | Roman classique
+L'Étranger | Albert Camus | Roman classique
+La Peste | Albert Camus | Roman classique
+Le Petit Prince | Antoine de Saint-Exupéry | Conte philosophique
+Vingt mille lieues sous les mers | Jules Verne | Aventure
+Le Tour du monde en quatre-vingts jours | Jules Verne | Aventure
+Germinal | Émile Zola | Roman classique
+Le Rouge et le Noir | Stendhal | Roman classique
+Frankenstein | Mary Shelley | Horreur gothique
+Dracula | Bram Stoker | Horreur gothique
+The Strange Case of Dr Jekyll and Mr Hyde | Robert Louis Stevenson | Horreur gothique
+Treasure Island | Robert Louis Stevenson | Aventure
+Alice's Adventures in Wonderland | Lewis Carroll | Conte philosophique
+The Alchemist | Paulo Coelho | Conte initiatique
+Siddhartha | Hermann Hesse | Conte initiatique
+Jonathan Livingston Seagull | Richard Bach | Conte initiatique
+Season of Migration to the North | Tayeb Salih | Roman classique
+Le Pain nu | Mohamed Choukri | Roman classique
+La Nuit sacrée | Tahar Ben Jelloun | Roman classique
+Palace Walk | Naguib Mahfouz | Roman classique
+
+# ---------- Romans contemporains ----------
+The Kite Runner | Khaled Hosseini | Roman contemporain
+A Thousand Splendid Suns | Khaled Hosseini | Roman contemporain
+The Book Thief | Markus Zusak | Roman contemporain
+The Fault in Our Stars | John Green | Roman contemporain
+Life of Pi | Yann Martel | Aventure
+The Midnight Library | Matt Haig | Roman contemporain
+Where the Crawdads Sing | Delia Owens | Roman contemporain
+It Ends with Us | Colleen Hoover | Roman contemporain
+Normal People | Sally Rooney | Roman contemporain
+The Seven Husbands of Evelyn Hugo | Taylor Jenkins Reid | Roman contemporain
+Norwegian Wood | Haruki Murakami | Roman contemporain
+Kafka on the Shore | Haruki Murakami | Roman contemporain
+The Road | Cormac McCarthy | Roman contemporain
+Twilight | Stephenie Meyer | Fantasy
+The Notebook | Nicholas Sparks | Roman contemporain
+Me Before You | Jojo Moyes | Roman contemporain
+The Housemaid | Freida McFadden | Thriller
+
+# ---------- Policier / Thriller ----------
+The Da Vinci Code | Dan Brown | Thriller
+Angels & Demons | Dan Brown | Thriller
+Inferno | Dan Brown | Thriller
+Gone Girl | Gillian Flynn | Thriller
+The Girl with the Dragon Tattoo | Stieg Larsson | Thriller
+The Silent Patient | Alex Michaelides | Thriller
+The Girl on the Train | Paula Hawkins | Thriller
+And Then There Were None | Agatha Christie | Policier
+Murder on the Orient Express | Agatha Christie | Policier
+The Hound of the Baskervilles | Arthur Conan Doyle | Policier
+A Study in Scarlet | Arthur Conan Doyle | Policier
+The Godfather | Mario Puzo | Thriller
+The Shining | Stephen King | Horreur gothique
+It | Stephen King | Horreur gothique
+
+# ---------- Fantasy / Science-fiction ----------
+Harry Potter and the Philosopher's Stone | J. K. Rowling | Fantasy
+Harry Potter and the Chamber of Secrets | J. K. Rowling | Fantasy
+Harry Potter and the Prisoner of Azkaban | J. K. Rowling | Fantasy
+Harry Potter and the Goblet of Fire | J. K. Rowling | Fantasy
+Harry Potter and the Deathly Hallows | J. K. Rowling | Fantasy
+The Hobbit | J. R. R. Tolkien | Fantasy
+The Fellowship of the Ring | J. R. R. Tolkien | Fantasy
+A Game of Thrones | George R. R. Martin | Fantasy
+The Name of the Wind | Patrick Rothfuss | Fantasy
+The Lion, the Witch and the Wardrobe | C. S. Lewis | Fantasy
+Percy Jackson and the Lightning Thief | Rick Riordan | Fantasy
+Fourth Wing | Rebecca Yarros | Fantasy
+A Court of Thorns and Roses | Sarah J. Maas | Fantasy
+Dune | Frank Herbert | Science-fiction
+Foundation | Isaac Asimov | Science-fiction
+I, Robot | Isaac Asimov | Science-fiction
+The Hitchhiker's Guide to the Galaxy | Douglas Adams | Science-fiction
+Ender's Game | Orson Scott Card | Science-fiction
+The Martian | Andy Weir | Science-fiction
+Project Hail Mary | Andy Weir | Science-fiction
+The Three-Body Problem | Liu Cixin | Science-fiction
+Neuromancer | William Gibson | Science-fiction

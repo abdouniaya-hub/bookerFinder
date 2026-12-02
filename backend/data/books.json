@@ -1,0 +1,1069 @@
+{
+ "books": [
+  {
+   "id": "petit-prince",
+   "title": "Le Petit Prince",
+   "author": "Antoine de Saint-Exupéry",
+   "year": 1943,
+   "genre": "Conte philosophique",
+   "themes": [
+    "enfance",
+    "amitié",
+    "philosophie",
+    "voyage",
+    "amour"
+   ],
+   "description": "Un aviateur échoué dans le désert du Sahara rencontre un petit garçon venu d'une autre planète. À travers ses récits de voyage d'astéroïde en astéroïde, le petit prince interroge le monde des adultes, l'amitié, l'amour et le sens des choses essentielles, invisibles pour les yeux.",
+   "cover": {
+    "bg": [
+     "#0f2a5c",
+     "#1d4e9e"
+    ],
+    "motifs": [
+     "stars",
+     "planet-small",
+     "silhouette-small"
+    ],
+    "accent": "#f3c74f",
+    "tc": "#ffffff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "petit-prince-poche",
+   "editionOf": "petit-prince",
+   "title": "Le Petit Prince",
+   "subtitle": "Édition poche",
+   "author": "Antoine de Saint-Exupéry",
+   "year": 1999,
+   "genre": "Conte philosophique",
+   "themes": [
+    "enfance",
+    "amitié",
+    "philosophie",
+    "voyage",
+    "amour"
+   ],
+   "description": "Édition de poche du conte de Saint-Exupéry : la rencontre entre un aviateur perdu dans le désert et un enfant venu d'une petite planète, une réflexion poétique sur l'amitié, l'amour et le regard des adultes.",
+   "cover": {
+    "bg": [
+     "#16346e",
+     "#2a62b8"
+    ],
+    "motifs": [
+     "stars",
+     "planet-small",
+     "silhouette-small"
+    ],
+    "accent": "#ffd866",
+    "tc": "#ffffff",
+    "layout": "bottom",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "etranger",
+   "title": "L'Étranger",
+   "author": "Albert Camus",
+   "year": 1942,
+   "genre": "Roman philosophique",
+   "themes": [
+    "absurde",
+    "philosophie",
+    "justice",
+    "mort",
+    "soleil"
+   ],
+   "description": "Meursault, employé de bureau à Alger, assiste sans émotion apparente à l'enterrement de sa mère puis commet un meurtre sur une plage écrasée de soleil. Son procès devient celui de son indifférence face aux conventions sociales : un roman fondateur de la pensée de l'absurde.",
+   "cover": {
+    "bg": [
+     "#f2a23a",
+     "#e2632b"
+    ],
+    "motifs": [
+     "sun",
+     "silhouette"
+    ],
+    "accent": "#fff1c9",
+    "tc": "#1b1b1b",
+    "layout": "top",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "sisyphe",
+   "title": "Le Mythe de Sisyphe",
+   "author": "Albert Camus",
+   "year": 1942,
+   "genre": "Philosophie",
+   "themes": [
+    "absurde",
+    "philosophie",
+    "sens de la vie",
+    "liberté"
+   ],
+   "description": "Essai sur l'absurde : face à un monde silencieux, faut-il renoncer ? Camus prend Sisyphe, condamné à pousser éternellement son rocher, comme figure de la révolte lucide et conclut qu'il faut l'imaginer heureux.",
+   "cover": {
+    "bg": [
+     "#8d8f94",
+     "#4e5259"
+    ],
+    "motifs": [
+     "mountain",
+     "boulder",
+     "silhouette-small"
+    ],
+    "accent": "#e9e4da",
+    "tc": "#ffffff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "peste",
+   "title": "La Peste",
+   "author": "Albert Camus",
+   "year": 1947,
+   "genre": "Roman philosophique",
+   "themes": [
+    "absurde",
+    "solidarité",
+    "épidémie",
+    "mort",
+    "résistance"
+   ],
+   "description": "Une épidémie de peste frappe la ville d'Oran, coupée du monde. Le docteur Rieux et ses compagnons luttent contre le fléau. Une chronique de la solidarité humaine et de la résistance face au mal.",
+   "cover": {
+    "bg": [
+     "#d9c45a",
+     "#8c7d3a"
+    ],
+    "motifs": [
+     "geometric-grid"
+    ],
+    "accent": "#2b2b2b",
+    "tc": "#1d1d1d",
+    "layout": "center",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "zarathoustra",
+   "title": "Ainsi parlait Zarathoustra",
+   "author": "Friedrich Nietzsche",
+   "year": 1883,
+   "genre": "Philosophie",
+   "themes": [
+    "philosophie",
+    "surhomme",
+    "volonté",
+    "morale",
+    "sagesse"
+   ],
+   "description": "Le prophète Zarathoustra descend de sa montagne pour annoncer la mort de Dieu et la venue du surhomme. Œuvre poétique et philosophique sur la volonté de puissance, l'éternel retour et la création de nouvelles valeurs.",
+   "cover": {
+    "bg": [
+     "#151515",
+     "#2c2618"
+    ],
+    "motifs": [
+     "sun-rays",
+     "mountain"
+    ],
+    "accent": "#d4a73c",
+    "tc": "#d4a73c",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "meditations",
+   "title": "Pensées pour moi-même",
+   "author": "Marc Aurèle",
+   "year": 180,
+   "genre": "Philosophie",
+   "themes": [
+    "stoïcisme",
+    "philosophie",
+    "sagesse",
+    "sérénité",
+    "développement personnel"
+   ],
+   "description": "Carnets personnels de l'empereur romain Marc Aurèle : maximes stoïciennes sur la maîtrise de soi, l'acceptation de ce qui ne dépend pas de nous, la vertu et la sérénité face aux épreuves.",
+   "cover": {
+    "bg": [
+     "#efe7d8",
+     "#d8cbb2"
+    ],
+    "motifs": [
+     "column",
+     "laurel"
+    ],
+    "accent": "#8a6d3b",
+    "tc": "#3a2e1e",
+    "layout": "bottom",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "prince-machiavel",
+   "title": "Le Prince",
+   "author": "Nicolas Machiavel",
+   "year": 1532,
+   "genre": "Philosophie politique",
+   "themes": [
+    "pouvoir",
+    "politique",
+    "stratégie",
+    "philosophie"
+   ],
+   "description": "Traité sur l'art de conquérir et de conserver le pouvoir. Machiavel y décrit la politique telle qu'elle est, et non telle qu'elle devrait être, en distinguant la morale privée de la raison d'État.",
+   "cover": {
+    "bg": [
+     "#5c1414",
+     "#2d0a0a"
+    ],
+    "motifs": [
+     "crown"
+    ],
+    "accent": "#d6a945",
+    "tc": "#efd9a6",
+    "layout": "bottom",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "hobbit",
+   "title": "Le Hobbit",
+   "author": "J.R.R. Tolkien",
+   "year": 1937,
+   "genre": "Fantasy",
+   "themes": [
+    "aventure",
+    "dragon",
+    "magie",
+    "voyage",
+    "courage"
+   ],
+   "description": "Bilbon Sacquet, paisible hobbit, est entraîné par le magicien Gandalf et treize nains dans une quête pour reprendre un trésor gardé par le dragon Smaug au cœur de la Montagne Solitaire.",
+   "cover": {
+    "bg": [
+     "#2f5d3a",
+     "#173521"
+    ],
+    "motifs": [
+     "mountain",
+     "dragon-wing",
+     "sun"
+    ],
+    "accent": "#e5b04a",
+    "tc": "#f4e8c8",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "seigneur-anneaux",
+   "title": "Le Seigneur des Anneaux",
+   "author": "J.R.R. Tolkien",
+   "year": 1954,
+   "genre": "Fantasy",
+   "themes": [
+    "aventure",
+    "magie",
+    "pouvoir",
+    "amitié",
+    "guerre",
+    "quête"
+   ],
+   "description": "Frodon hérite d'un anneau maléfique forgé par Sauron. Accompagné de la Communauté de l'Anneau, il entreprend un voyage périlleux vers le Mordor pour le détruire dans les flammes de la Montagne du Destin.",
+   "cover": {
+    "bg": [
+     "#0d0d0d",
+     "#1f1a12"
+    ],
+    "motifs": [
+     "ring",
+     "flames-small"
+    ],
+    "accent": "#e0b445",
+    "tc": "#e0b445",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "nom-du-vent",
+   "title": "Le Nom du vent",
+   "author": "Patrick Rothfuss",
+   "year": 2007,
+   "genre": "Fantasy",
+   "themes": [
+    "magie",
+    "musique",
+    "université",
+    "quête",
+    "mémoire"
+   ],
+   "description": "Kvothe, aubergiste discret, raconte sa véritable histoire : enfant de la troupe ambulante, orphelin des rues, puis étudiant prodige à l'Université où il apprend la sympathie et cherche le nom secret du vent.",
+   "cover": {
+    "bg": [
+     "#1a3a7a",
+     "#0b1a3d"
+    ],
+    "motifs": [
+     "silhouette",
+     "wind"
+    ],
+    "accent": "#9cc3ff",
+    "tc": "#ffffff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "harry-potter",
+   "title": "Harry Potter à l'école des sorciers",
+   "author": "J.K. Rowling",
+   "year": 1997,
+   "genre": "Fantasy",
+   "themes": [
+    "magie",
+    "école",
+    "amitié",
+    "enfance",
+    "courage"
+   ],
+   "description": "Le jour de ses onze ans, Harry apprend qu'il est un sorcier et intègre l'école de Poudlard. Il s'y fait des amis, découvre la magie et le mystère de la pierre philosophale.",
+   "cover": {
+    "bg": [
+     "#1b2550",
+     "#3b2a6e"
+    ],
+    "motifs": [
+     "stars",
+     "castle",
+     "moon"
+    ],
+    "accent": "#f1c75a",
+    "tc": "#f1c75a",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "dune",
+   "title": "Dune",
+   "author": "Frank Herbert",
+   "year": 1965,
+   "genre": "Science-fiction",
+   "themes": [
+    "désert",
+    "pouvoir",
+    "écologie",
+    "religion",
+    "politique",
+    "espace"
+   ],
+   "description": "Sur Arrakis, planète désertique et seule source de l'épice, le jeune Paul Atréides voit sa famille trahie. Réfugié parmi les Fremen, il devient le centre d'une prophétie qui bouleversera l'empire galactique.",
+   "cover": {
+    "bg": [
+     "#e8a24c",
+     "#b55a24"
+    ],
+    "motifs": [
+     "dunes",
+     "planet",
+     "silhouette-small"
+    ],
+    "accent": "#fbe2b0",
+    "tc": "#3b1a08",
+    "layout": "top",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "dune-2021",
+   "editionOf": "dune",
+   "title": "Dune",
+   "subtitle": "Édition collector",
+   "author": "Frank Herbert",
+   "year": 2021,
+   "genre": "Science-fiction",
+   "themes": [
+    "désert",
+    "pouvoir",
+    "écologie",
+    "religion",
+    "politique",
+    "espace"
+   ],
+   "description": "Édition collector du chef-d'œuvre de Frank Herbert : la saga de Paul Atréides sur la planète désertique Arrakis, entre complots politiques, écologie et prophétie.",
+   "cover": {
+    "bg": [
+     "#c9772f",
+     "#7c3414"
+    ],
+    "motifs": [
+     "dunes",
+     "planet"
+    ],
+    "accent": "#ffd9a0",
+    "tc": "#fff4e0",
+    "layout": "center",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "fondation",
+   "title": "Fondation",
+   "author": "Isaac Asimov",
+   "year": 1951,
+   "genre": "Science-fiction",
+   "themes": [
+    "espace",
+    "empire",
+    "science",
+    "futur",
+    "politique"
+   ],
+   "description": "Le mathématicien Hari Seldon prédit grâce à la psychohistoire la chute de l'Empire galactique. Pour réduire l'âge des ténèbres qui suivra, il crée la Fondation, gardienne du savoir humain.",
+   "cover": {
+    "bg": [
+     "#0a1430",
+     "#123a6b"
+    ],
+    "motifs": [
+     "planet",
+     "orbits",
+     "stars"
+    ],
+    "accent": "#7fd3ff",
+    "tc": "#ffffff",
+    "layout": "bottom",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "1984",
+   "title": "1984",
+   "author": "George Orwell",
+   "year": 1949,
+   "genre": "Dystopie",
+   "themes": [
+    "totalitarisme",
+    "surveillance",
+    "liberté",
+    "politique",
+    "manipulation"
+   ],
+   "description": "Dans l'Océania gouvernée par Big Brother, Winston Smith travaille à réécrire l'histoire au ministère de la Vérité. Sa rébellion intime contre la surveillance permanente et la police de la pensée le mènera à sa perte.",
+   "cover": {
+    "bg": [
+     "#c0181e",
+     "#6e0b0e"
+    ],
+    "motifs": [
+     "eye"
+    ],
+    "accent": "#111111",
+    "tc": "#ffffff",
+    "layout": "bottom",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "meilleur-des-mondes",
+   "title": "Le Meilleur des mondes",
+   "author": "Aldous Huxley",
+   "year": 1932,
+   "genre": "Dystopie",
+   "themes": [
+    "totalitarisme",
+    "science",
+    "bonheur",
+    "conditionnement",
+    "liberté"
+   ],
+   "description": "Dans une société future, les humains sont conçus en laboratoire et conditionnés pour accepter leur caste. Le bonheur est garanti par le soma, jusqu'à ce qu'un « sauvage » remette en cause ce monde parfait.",
+   "cover": {
+    "bg": [
+     "#bfe0ef",
+     "#7fb6d4"
+    ],
+    "motifs": [
+     "geometric-circles"
+    ],
+    "accent": "#1b4a66",
+    "tc": "#0f2f44",
+    "layout": "top",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "fahrenheit",
+   "title": "Fahrenheit 451",
+   "author": "Ray Bradbury",
+   "year": 1953,
+   "genre": "Dystopie",
+   "themes": [
+    "censure",
+    "livres",
+    "liberté",
+    "totalitarisme",
+    "feu"
+   ],
+   "description": "Montag est pompier : son métier est de brûler les livres, interdits par l'État. Sa rencontre avec une jeune fille curieuse l'amène à douter puis à se révolter pour sauver la mémoire des œuvres.",
+   "cover": {
+    "bg": [
+     "#f06a1d",
+     "#a3200f"
+    ],
+    "motifs": [
+     "flames",
+     "book"
+    ],
+    "accent": "#ffd27a",
+    "tc": "#1a0a05",
+    "layout": "top",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "frankenstein",
+   "title": "Frankenstein",
+   "author": "Mary Shelley",
+   "year": 1818,
+   "genre": "Horreur gothique",
+   "themes": [
+    "science",
+    "création",
+    "monstre",
+    "solitude",
+    "gothique"
+   ],
+   "description": "Le jeune savant Victor Frankenstein donne vie à une créature assemblée à partir de cadavres. Rejetée par son créateur et par les hommes, la créature se venge. Un récit fondateur sur les limites de la science.",
+   "cover": {
+    "bg": [
+     "#1e3326",
+     "#0b140e"
+    ],
+    "motifs": [
+     "moon",
+     "silhouette",
+     "lightning"
+    ],
+    "accent": "#cfe8a6",
+    "tc": "#cfe8a6",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "dracula",
+   "title": "Dracula",
+   "author": "Bram Stoker",
+   "year": 1897,
+   "genre": "Horreur gothique",
+   "themes": [
+    "vampire",
+    "gothique",
+    "mort",
+    "peur",
+    "nuit"
+   ],
+   "description": "Le clerc de notaire Jonathan Harker se rend en Transylvanie chez le comte Dracula. Il découvre la nature vampirique de son hôte, qui part ensuite semer la terreur à Londres.",
+   "cover": {
+    "bg": [
+     "#4a0610",
+     "#120104"
+    ],
+    "motifs": [
+     "moon-big",
+     "castle",
+     "bats"
+    ],
+    "accent": "#e8e0d0",
+    "tc": "#e8e0d0",
+    "layout": "bottom",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "baskerville",
+   "title": "Le Chien des Baskerville",
+   "author": "Arthur Conan Doyle",
+   "year": 1902,
+   "genre": "Policier",
+   "themes": [
+    "enquête",
+    "mystère",
+    "crime",
+    "déduction",
+    "nuit"
+   ],
+   "description": "Une malédiction plane sur la famille Baskerville : un chien démoniaque hanterait la lande. Sherlock Holmes et le docteur Watson enquêtent pour démêler le surnaturel de la machination criminelle.",
+   "cover": {
+    "bg": [
+     "#123c3e",
+     "#061b1c"
+    ],
+    "motifs": [
+     "moon",
+     "silhouette",
+     "fog"
+    ],
+    "accent": "#d9e6d0",
+    "tc": "#ffffff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "orient-express",
+   "title": "Le Crime de l'Orient-Express",
+   "author": "Agatha Christie",
+   "year": 1934,
+   "genre": "Policier",
+   "themes": [
+    "enquête",
+    "crime",
+    "mystère",
+    "train",
+    "déduction"
+   ],
+   "description": "Bloqué par la neige, l'Orient-Express devient le théâtre d'un meurtre. Hercule Poirot interroge les passagers, chacun suspect, pour résoudre l'une des énigmes les plus célèbres du roman policier.",
+   "cover": {
+    "bg": [
+     "#1a2440",
+     "#0b1022"
+    ],
+    "motifs": [
+     "art-deco",
+     "snow"
+    ],
+    "accent": "#d8b45c",
+    "tc": "#d8b45c",
+    "layout": "center",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "orgueil",
+   "title": "Orgueil et Préjugés",
+   "author": "Jane Austen",
+   "year": 1813,
+   "genre": "Romance classique",
+   "themes": [
+    "amour",
+    "société",
+    "mariage",
+    "famille",
+    "préjugés"
+   ],
+   "description": "Elizabeth Bennet, vive et indépendante, et le fier Mr Darcy se jugent mal dès leur première rencontre. Entre bals et convenances de la gentry anglaise, ils apprennent à dépasser leurs préjugés.",
+   "cover": {
+    "bg": [
+     "#f3cdd3",
+     "#e49aa8"
+    ],
+    "motifs": [
+     "rose",
+     "frame"
+    ],
+    "accent": "#8b2742",
+    "tc": "#5a1428",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "fleurs-du-mal",
+   "title": "Les Fleurs du mal",
+   "author": "Charles Baudelaire",
+   "year": 1857,
+   "genre": "Poésie",
+   "themes": [
+    "poésie",
+    "mélancolie",
+    "beauté",
+    "amour",
+    "mort"
+   ],
+   "description": "Recueil poétique où Baudelaire explore le spleen et l'idéal, la beauté née du mal, la ville moderne, l'amour et la mort. Une œuvre majeure qui a ouvert la voie à la poésie moderne.",
+   "cover": {
+    "bg": [
+     "#121212",
+     "#262626"
+    ],
+    "motifs": [
+     "rose"
+    ],
+    "accent": "#b3122a",
+    "tc": "#ffffff",
+    "layout": "bottom",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "miserables",
+   "title": "Les Misérables",
+   "author": "Victor Hugo",
+   "year": 1862,
+   "genre": "Roman classique",
+   "themes": [
+    "justice",
+    "pauvreté",
+    "rédemption",
+    "révolution",
+    "société"
+   ],
+   "description": "Ancien bagnard, Jean Valjean tente de se racheter tout en étant traqué par l'inspecteur Javert. Une fresque sociale et historique sur la misère, la justice et la rédemption dans la France du XIXe siècle.",
+   "cover": {
+    "bg": [
+     "#4a5566",
+     "#1f2630"
+    ],
+    "motifs": [
+     "silhouette",
+     "barricade"
+    ],
+    "accent": "#e04a3a",
+    "tc": "#ffffff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "monte-cristo",
+   "title": "Le Comte de Monte-Cristo",
+   "author": "Alexandre Dumas",
+   "year": 1844,
+   "genre": "Aventure",
+   "themes": [
+    "vengeance",
+    "trahison",
+    "aventure",
+    "mer",
+    "justice"
+   ],
+   "description": "Trahi le jour de ses fiançailles, Edmond Dantès est emprisonné au château d'If. Il s'évade, découvre un trésor sur l'île de Monte-Cristo et revient, devenu comte, pour se venger de ceux qui l'ont trahi.",
+   "cover": {
+    "bg": [
+     "#0c2f57",
+     "#061629"
+    ],
+    "motifs": [
+     "waves",
+     "castle-small",
+     "moon"
+    ],
+    "accent": "#c9d8e8",
+    "tc": "#e9d9a8",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "vingt-mille",
+   "title": "Vingt mille lieues sous les mers",
+   "author": "Jules Verne",
+   "year": 1870,
+   "genre": "Aventure",
+   "themes": [
+    "mer",
+    "science",
+    "exploration",
+    "aventure",
+    "voyage"
+   ],
+   "description": "Le professeur Aronnax est fait prisonnier à bord du Nautilus, sous-marin du mystérieux capitaine Nemo. Ensemble ils explorent les fonds marins du monde entier, entre merveilles et dangers.",
+   "cover": {
+    "bg": [
+     "#1aa1a8",
+     "#0a4a5c"
+    ],
+    "motifs": [
+     "waves",
+     "bubbles",
+     "submarine"
+    ],
+    "accent": "#e8fbff",
+    "tc": "#ffffff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "alchimiste",
+   "title": "L'Alchimiste",
+   "author": "Paulo Coelho",
+   "year": 1988,
+   "genre": "Conte initiatique",
+   "themes": [
+    "destinée",
+    "voyage",
+    "rêve",
+    "désert",
+    "développement personnel"
+   ],
+   "description": "Santiago, jeune berger andalou, part à la recherche d'un trésor rêvé au pied des pyramides d'Égypte. Au fil de son voyage, il apprend à écouter son cœur et à suivre sa légende personnelle.",
+   "cover": {
+    "bg": [
+     "#f3d58a",
+     "#d79a3c"
+    ],
+    "motifs": [
+     "sun",
+     "dunes",
+     "silhouette-small"
+    ],
+    "accent": "#7a3d12",
+    "tc": "#5a2a0c",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "quatre-accords",
+   "title": "Les Quatre Accords toltèques",
+   "author": "Don Miguel Ruiz",
+   "year": 1997,
+   "genre": "Développement personnel",
+   "themes": [
+    "sagesse",
+    "développement personnel",
+    "liberté",
+    "bonheur",
+    "spiritualité"
+   ],
+   "description": "Inspiré de la sagesse toltèque, ce livre propose quatre engagements simples — que votre parole soit impeccable, ne rien prendre personnellement, ne pas faire de suppositions, toujours faire de son mieux — pour se libérer des croyances limitantes.",
+   "cover": {
+    "bg": [
+     "#4b2a7a",
+     "#26134a"
+    ],
+    "motifs": [
+     "geometric-diamond"
+    ],
+    "accent": "#f2c14e",
+    "tc": "#ffffff",
+    "layout": "bottom",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "atomic-habits",
+   "title": "Un rien peut tout changer",
+   "author": "James Clear",
+   "year": 2018,
+   "genre": "Développement personnel",
+   "themes": [
+    "habitudes",
+    "développement personnel",
+    "productivité",
+    "psychologie",
+    "changement"
+   ],
+   "description": "Comment de petites habitudes, répétées chaque jour, produisent des résultats remarquables. L'auteur présente une méthode concrète pour créer de bonnes habitudes, se défaire des mauvaises et progresser de 1 % chaque jour.",
+   "cover": {
+    "bg": [
+     "#fbf6e9",
+     "#f0e6c8"
+    ],
+    "motifs": [
+     "dots-growth"
+    ],
+    "accent": "#e8b021",
+    "tc": "#1d1d1d",
+    "layout": "top",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "systeme-1-2",
+   "title": "Système 1 / Système 2",
+   "author": "Daniel Kahneman",
+   "year": 2011,
+   "genre": "Psychologie",
+   "themes": [
+    "psychologie",
+    "décision",
+    "biais cognitifs",
+    "pensée",
+    "économie"
+   ],
+   "description": "Le prix Nobel Daniel Kahneman décrit deux modes de pensée : le système 1, rapide et intuitif, et le système 2, lent et réfléchi. Il montre comment nos biais cognitifs influencent nos jugements et nos décisions.",
+   "cover": {
+    "bg": [
+     "#ffffff",
+     "#ecebe7"
+    ],
+    "motifs": [
+     "geometric-split"
+    ],
+    "accent": "#d62f2f",
+    "tc": "#1d1d1d",
+    "layout": "bottom",
+    "font": "sans"
+   }
+  },
+  {
+   "id": "frankl",
+   "title": "Découvrir un sens à sa vie",
+   "author": "Viktor E. Frankl",
+   "year": 1946,
+   "genre": "Psychologie",
+   "themes": [
+    "sens de la vie",
+    "psychologie",
+    "résilience",
+    "souffrance",
+    "philosophie"
+   ],
+   "description": "Psychiatre rescapé des camps de concentration, Viktor Frankl raconte son expérience et présente la logothérapie : la recherche de sens comme moteur fondamental de l'existence humaine, même dans la souffrance.",
+   "cover": {
+    "bg": [
+     "#f1ead9",
+     "#d9cdb0"
+    ],
+    "motifs": [
+     "sun",
+     "silhouette-small",
+     "horizon"
+    ],
+    "accent": "#c2572b",
+    "tc": "#2b2116",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "reves",
+   "title": "L'Interprétation des rêves",
+   "author": "Sigmund Freud",
+   "year": 1899,
+   "genre": "Psychologie",
+   "themes": [
+    "psychologie",
+    "rêves",
+    "inconscient",
+    "psychanalyse",
+    "esprit"
+   ],
+   "description": "Ouvrage fondateur de la psychanalyse : Freud y propose que les rêves sont la réalisation déguisée de désirs refoulés et décrit les mécanismes du travail du rêve, voie royale vers l'inconscient.",
+   "cover": {
+    "bg": [
+     "#2a1b4d",
+     "#120a26"
+    ],
+    "motifs": [
+     "moon",
+     "eye",
+     "stars"
+    ],
+    "accent": "#c9b6ff",
+    "tc": "#efe7ff",
+    "layout": "top",
+    "font": "serif"
+   }
+  },
+  {
+   "id": "sapiens",
+   "title": "Sapiens",
+   "author": "Yuval Noah Harari",
+   "year": 2011,
+   "genre": "Essai historique",
+   "themes": [
+    "histoire",
+    "humanité",
+    "évolution",
+    "société",
+    "anthropologie"
+   ],
+   "description": "Une brève histoire de l'humanité, de l'apparition d'Homo sapiens à la révolution scientifique. Harari montre comment la capacité à croire en des fictions partagées a permis aux humains de coopérer à grande échelle.",
+   "cover": {
+    "bg": [
+     "#fafafa",
+     "#efefef"
+    ],
+    "motifs": [
+     "hand"
+    ],
+    "accent": "#2c2c2c",
+    "tc": "#c43a2a",
+    "layout": "top",
+    "font": "sans"
+   }
+  }
+ ],
+ "theme_groups": {
+  "Philosophie": [
+   "philosophie",
+   "absurde",
+   "stoïcisme",
+   "sagesse",
+   "sens de la vie",
+   "morale"
+  ],
+  "Psychologie": [
+   "psychologie",
+   "inconscient",
+   "biais cognitifs",
+   "décision",
+   "rêves",
+   "résilience"
+  ],
+  "Développement personnel": [
+   "développement personnel",
+   "habitudes",
+   "productivité",
+   "bonheur",
+   "changement"
+  ],
+  "Fantasy & Magie": [
+   "magie",
+   "dragon",
+   "quête"
+  ],
+  "Science-fiction": [
+   "espace",
+   "futur",
+   "science"
+  ],
+  "Dystopie & Politique": [
+   "totalitarisme",
+   "politique",
+   "pouvoir",
+   "surveillance",
+   "censure"
+  ],
+  "Mystère & Enquête": [
+   "enquête",
+   "mystère",
+   "crime",
+   "déduction"
+  ],
+  "Aventure & Voyage": [
+   "aventure",
+   "voyage",
+   "mer",
+   "exploration"
+  ],
+  "Amour & Société": [
+   "amour",
+   "société",
+   "mariage",
+   "famille",
+   "justice"
+  ],
+  "Gothique & Nuit": [
+   "gothique",
+   "vampire",
+   "monstre",
+   "nuit",
+   "peur"
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "source": "covers",
+ "n_books": 106,
+ "n_genres": 1,
+ "n_linked_goodbooks": 84,
+ "cbir": [
+  {
+   "model": "Descripteur 132 dim.",
+   "top1": 0.9811320754716981,
+   "top5": 0.9905660377358491,
+   "mrr": 0.9840801886792453
+  }
+ ],
+ "diagnostics": {},
+ "precision_at_10_same_genre": {
+  "hasard": 1.0,
+  "visuel (132 dim.)": 1.0
+ },
+ "collaborative": {
+  "best_k": 128,
+  "hit_rate_at_10_test": 0.16,
+  "popularity_hit_rate_at_10_test": 0.0,
+  "sweep": [
+   {
+    "k": 8,
+    "val_hit_rate": 0.023,
+    "train_rmse": 1.2378076312815616
+   },
+   {
+    "k": 16,
+    "val_hit_rate": 0.058,
+    "train_rmse": 1.2068116736806553
+   },
+   {
+    "k": 32,
+    "val_hit_rate": 0.081,
+    "train_rmse": 1.1747875833221906
+   },
+   {
+    "k": 64,
+    "val_hit_rate": 0.111,
+    "train_rmse": 1.118529885972018
+   },
+   {
+    "k": 128,
+    "val_hit_rate": 0.168,
+    "train_rmse": 1.0464407152676503
+   }
+  ]
+ }
+}

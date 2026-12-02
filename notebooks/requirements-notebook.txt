@@ -1,0 +1,16 @@
+# Notebook d'entraînement — pip install -r notebooks/requirements-notebook.txt
+ipykernel
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+joblib
+requests
+opencv-python-headless
+flask
+kagglehub
+# --- Optionnel (CNN ResNet-50 + CLIP) : plus long à installer (~2 Go) ---
+# torch
+# torchvision
+# transformers
